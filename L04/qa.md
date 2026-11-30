@@ -25,7 +25,7 @@ Every image was checked against a checklist, not "by eye"
 |---|---|---|
 | 5 anchors | ✅ all | ✅ all |
 | Light stubble | ⚠️ barely visible | ✅ clearly visible |
-| Plain background | ✅ / ⚠️ a floor in run 2 | ✅ both |
+| Plain background | ⚠️ a floor in run a / ✅ run b | ✅ both |
 | No logos, no text | ✅ | ⚠️ small emblem or label on the jacket chest |
 | Detail | good | higher (pockets, seams, shoes) |
 
