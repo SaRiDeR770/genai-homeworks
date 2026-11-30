@@ -7,3 +7,4 @@ Course: GenAI Basics
 | L01 | [AI Use-Case Memo: Triage of Failed Autotests](L01/README.md) |
 | L02 | [Support Message Classifier: Zero-Shot vs Few-Shot](L02/README.md) |
 | L03 | [Your Own JSON Contract (Track A)](L03/README.md) |
+| L04 | [Image Generation: Delivery Courier Series (Track B)](L04/README.md) |
