@@ -35,7 +35,7 @@ Studio photography, clean even lighting. No brand names, no logos, no text.
 
 Output: `images/02_sheet_gemini_a.jpeg`, `images/02_sheet_gemini_b.jpeg`, `images/02_sheet_chatgpt_a.png`, `images/02_sheet_chatgpt_b.png`
 
-Master chosen: `02_sheet_gemini_a.jpeg` (the only sheet with no logos and a plain background)
+Master chosen: `02_sheet_gemini_a.jpeg` (Gemini sheets had no logos, ChatGPT sheets had a small emblem on the jacket chest)
 
 ## 3. Scenes
 
