@@ -9,3 +9,4 @@ Course: GenAI Basics
 | L03 | [Your Own JSON Contract (Track A)](L03/README.md) |
 | L04 | [Image Generation: Delivery Courier Series (Track B)](L04/README.md) |
 | L05 | [Video Generation: Three-Shot Courier Story (Track B)](L05/README.md) |
+| L06 | [Speech and Audio: Voicing the Courier Video (Track B)](L06/README.md) |
