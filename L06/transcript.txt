@@ -1,0 +1,8 @@
+Speech-to-text of final_voiced.mp4
+Model: Whisper small (faster-whisper 1.2.1, CPU, int8), language en, run locally
+
+[01.00-03.90] Order 417 is picked up, still hot.
+[08.10-11.60] Rain on the Avenue, Timmer takes the short route.
+[15.00-16.48] Here is your order, enjoy!
+[17.26-17.98] Thank you!
+[18.78-21.86] 12 minutes door-to-door, order delivered.
