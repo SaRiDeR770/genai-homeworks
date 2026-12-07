@@ -9,8 +9,12 @@ Result: −14.3 LUFS, −1.2 dBTP, all script lines found in the speech-to-text 
 Label: AI-generated voice, AI-generated video and background sound
 
 ## final_voiced.mp4
+https://github.com/user-attachments/assets/e0cec6ed-b9c6-4785-9e56-2f326fb18af5
+
 
 ## Loudness meter (measured on the MP4)
+<img width="1280" height="780" alt="loudness_meter" src="https://github.com/user-attachments/assets/9157c9d9-1f19-48cc-b719-cfdf7a4a1703" />
+
 
 ## Files
 
@@ -18,6 +22,4 @@ Label: AI-generated voice, AI-generated video and background sound
 - [audio_spec.md](audio_spec.md): voices, settings, mix chain, cost
 - [audio_qa.md](audio_qa.md): voice comparison, script vs transcript, slide 18 checklist
 - [transcript.txt](transcript.txt): speech-to-text of the exported MP4 (Whisper small)
-- [audio/README.md](audio/README.md): voice lines (both services), voice track, background, mix
-
-Note: the web upload of binary files to this repository returns HTTP 400, so the video, the meter image and the audio files (as `audio.zip`) are embedded as GitHub attachments
+- [audio/README.md](audio/README.md): both voices (Gemini and Kokoro)
