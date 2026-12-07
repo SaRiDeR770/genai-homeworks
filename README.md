@@ -8,3 +8,4 @@ Course: GenAI Basics
 | L02 | [Support Message Classifier: Zero-Shot vs Few-Shot](L02/README.md) |
 | L03 | [Your Own JSON Contract (Track A)](L03/README.md) |
 | L04 | [Image Generation: Delivery Courier Series (Track B)](L04/README.md) |
+| L05 | [Video Generation: Three-Shot Courier Story (Track B)](L05/README.md) |
