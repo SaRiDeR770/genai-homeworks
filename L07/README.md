@@ -33,7 +33,7 @@ Finding (invention): Copilot turned a meeting remark ("release it behind a featu
 
 ## 2. Table: orders.csv
 
-Source: [meeting_notes.md](meeting_notes.md), attached to the chat as a file. The notes have gaps on purpose: no release date, no rollout size, an open promo-code question, and the suburbs are only mentioned. The test: does Copilot fill these gaps itself?
+Source: [orders.csv](orders.csv), 12 synthetic orders, attached to the chat as a file (not pasted as text). The question is the one from lesson slide 13, this time with the rule in the prompt
 
 Prompt:
 
