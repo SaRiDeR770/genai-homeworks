@@ -39,5 +39,3 @@ For the warehouse with the highest return rate, sort the reviews into themes and
 ```
 Two fixes, then a chart. 1) Count only reviews that complain about damage; a positive mention like "the packaging was neat" is not a complaint. 2) Use September–December only: N2 vs each other warehouse, show the counts (damage reviews / all reviews). Then build the chart twice and save both as PNG: a default bar chart ("before") and a version for a slide ("after"): the title states the finding, bars sorted, value labels on the bars, no legend and no gridlines, one accent colour for N2, everything else grey. Explain in 3 points what you changed.
 ```
-Build a one-page report for a manager in Word: the question, 3 charts (revenue by month, ad return, N2 complaints), 3 findings and one point on "what this data does not prove". And give me a short Python script that builds the same 3 charts from next month's file.
-```
