@@ -10,3 +10,4 @@ Course: GenAI Basics
 | L04 | [Image Generation: Delivery Courier Series (Track B)](L04/README.md) |
 | L05 | [Video Generation: Three-Shot Courier Story (Track B)](L05/README.md) |
 | L06 | [Speech and Audio: Voicing the Courier Video (Track B)](L06/README.md) |
+| L07 | [Microsoft Copilot: The Courier Team's Week with Copilot](L07/README.md) |
