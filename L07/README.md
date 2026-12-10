@@ -3,6 +3,7 @@
 Tool: Microsoft Copilot Chat (Basic), IT Park school account, free, no licence
 
 Data: synthetic courier data only. No real names, e-mails or secrets. The lecturer's `demo_courier_copilot/` files were not shared, so I made my own synthetic files, [meeting_notes.md](meeting_notes.md) and [orders.csv](orders.csv), with the same delivery rules as lesson slides 8 and 13
+
 ## 1. Brief from meeting_notes.md
 
 Source: [meeting_notes.md](meeting_notes.md), attached to the chat as a file. The notes have gaps on purpose: no release date, no rollout size, an open promo-code question, and the suburbs are only mentioned. The test: does Copilot fill these gaps itself?
