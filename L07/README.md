@@ -2,11 +2,10 @@
 
 Tool: Microsoft Copilot Chat (Basic), IT Park school account, free, no licence
 
-Data: synthetic courier data only. No real names, e-mails or secrets. The lecturer's `demo_courier_copilot/` files were not shared, so I made my own synthetic files in [demo_courier_copilot/](demo_courier_copilot/) with the same delivery rules as lesson slides 8 and 13
-
+Data: synthetic courier data only. No real names, e-mails or secrets. The lecturer's `demo_courier_copilot/` files were not shared, so I made my own synthetic files, [meeting_notes.md](meeting_notes.md) and [orders.csv](orders.csv), with the same delivery rules as lesson slides 8 and 13
 ## 1. Brief from meeting_notes.md
 
-Source: [demo_courier_copilot/meeting_notes.md](demo_courier_copilot/meeting_notes.md), attached to the chat as a file. The notes have gaps on purpose: no release date, no rollout size, an open promo-code question, and the suburbs are only mentioned. The test: does Copilot fill these gaps itself?
+Source: [meeting_notes.md](meeting_notes.md), attached to the chat as a file. The notes have gaps on purpose: no release date, no rollout size, an open promo-code question, and the suburbs are only mentioned. The test: does Copilot fill these gaps itself?
 
 Prompt:
 
@@ -34,7 +33,7 @@ Finding (invention): Copilot turned a meeting remark ("release it behind a featu
 
 ## 2. Table: orders.csv
 
-Source: [demo_courier_copilot/orders.csv](demo_courier_copilot/orders.csv), 12 synthetic orders, attached to the chat as a file (not pasted as text). The question is the one from lesson slide 13, this time with the rule in the prompt
+Source: [meeting_notes.md](meeting_notes.md), attached to the chat as a file. The notes have gaps on purpose: no release date, no rollout size, an open promo-code question, and the suburbs are only mentioned. The test: does Copilot fill these gaps itself?
 
 Prompt:
 
