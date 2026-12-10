@@ -11,4 +11,4 @@ Course: GenAI Basics
 | L05 | [Video Generation: Three-Shot Courier Story (Track B)](L05/README.md) |
 | L06 | [Speech and Audio: Voicing the Courier Video (Track B)](L06/README.md) |
 | L07 | [Microsoft Copilot: The Courier Team's Week with Copilot](L07/README.md) |
-| L08 | [AI for Data Analysis: Answer to Anna (partly done)](L08/README.md) |
+| L08 | [AI for Data Analysis: Answer to Anna](L08/README.md) |
