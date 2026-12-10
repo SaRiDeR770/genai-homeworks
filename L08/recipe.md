@@ -1,7 +1,7 @@
 # Recipe: how the analysis was made
 
 Tool: ChatGPT (free account), one chat, file uploaded to the chat. No paid AI in Excel.
-Data: `northstar_2025_synthetic.xlsx` (sheets Sales and Reviews). The same sheets are inside [analysis.xlsx](analysis.xlsx), unchanged.
+Data: [northstar_2025_synthetic.xlsx](northstar_2025_synthetic.xlsx) (sheets Sales and Reviews). The same sheets are inside [analysis.xlsx](analysis.xlsx), unchanged.
 Checking: every result was compared with numbers computed by code from the same file (see [checks.md](checks.md)).
 
 ## Prompts, in order
@@ -34,8 +34,8 @@ Fix the Returns sheet: 1) remove the (blank) rows: there are no rows with a blan
 For the warehouse with the highest return rate, sort the reviews into themes and compare with the other warehouses. Show 5 example reviews.
 ```
 
-5. Fix the count and make the chart slide-ready (slide 21). Result: `damage_reviews_before.png` and `damage_reviews_after.png` in [charts](charts/README.md).
-
+5. Fix the count and make the chart slide-ready (slide 21). Result: the before / after charts in [README](README.md#charts).
+ 
 ```
 Two fixes, then a chart. 1) Count only reviews that complain about damage; a positive mention like "the packaging was neat" is not a complaint. 2) Use September–December only: N2 vs each other warehouse, show the counts (damage reviews / all reviews). Then build the chart twice and save both as PNG: a default bar chart ("before") and a version for a slide ("after"): the title states the finding, bars sorted, value labels on the bars, no legend and no gridlines, one accent colour for N2, everything else grey. Explain in 3 points what you changed.
 ```
