@@ -53,12 +53,3 @@ Check:
 Fix one thing: only bug groups may reach "Click Create". After "Confirm groups", confirmed bug groups go to "Click Create → Jira bug created"; confirmed flaky, test data and environment groups go to a separate end box "No Jira bug: fix the test, data or environment". Keep everything else the same.
 ```
 
-![Diagram after the fix](diagram_after.png)
-
-Result: ✅ only bug groups reach "Click Create"; the other groups go to "No Jira bug". Everything else stayed the same. A small point left: the arrow to "No Jira bug" has no label.
-
-By mistake I first sent the fix in a new chat. There Claude said it could not see any diagram and asked me to paste it, instead of drawing one from memory.
-
-## Sharing
-
-Both artifacts stay private ("Only you"). I hand in screenshots and the PDF instead of a public link, because a public link is a publication (lesson slide 20).
