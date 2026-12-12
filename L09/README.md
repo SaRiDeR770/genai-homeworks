@@ -52,4 +52,4 @@ Check:
 ```
 Fix one thing: only bug groups may reach "Click Create". After "Confirm groups", confirmed bug groups go to "Click Create → Jira bug created"; confirmed flaky, test data and environment groups go to a separate end box "No Jira bug: fix the test, data or environment". Keep everything else the same.
 ```
-
+![Diagram after the fix](diagram_after.png)
