@@ -12,3 +12,4 @@ Course: GenAI Basics
 | L06 | [Speech and Audio: Voicing the Courier Video (Track B)](L06/README.md) |
 | L07 | [Microsoft Copilot: The Courier Team's Week with Copilot](L07/README.md) |
 | L08 | [AI for Data Analysis: Answer to Anna](L08/README.md) |
+| L09 | [Claude Ecosystem and Artifacts: Slides and a Diagram](L09/README.md) |
