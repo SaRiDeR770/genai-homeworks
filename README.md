@@ -13,3 +13,4 @@ Course: GenAI Basics
 | L07 | [Microsoft Copilot: The Courier Team's Week with Copilot](L07/README.md) |
 | L08 | [AI for Data Analysis: Answer to Anna](L08/README.md) |
 | L09 | [Claude Ecosystem and Artifacts: Slides and a Diagram](L09/README.md) |
+| L10 | [Open Models: Granite 8B on a Mac vs ChatGPT](L10/README.md) |
