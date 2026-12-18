@@ -9,14 +9,14 @@
 | File | What it is |
 |---|---|
 | [CLAUDE.md](CLAUDE.md) | Project rules: facts only from the source, keep the input files unchanged, write new files only under `drafts/`, do not send anything |
-| [.claude/skills/review-bug-report/SKILL.md](.claude/skills/review-bug-report/SKILL.md) | The skill: steps and output format |
-| [.claude/skills/review-bug-report/checklist.md](.claude/skills/review-bug-report/checklist.md) | Field-by-field checklist used by the skill |
+| [SKILL.md](SKILL.md) | The skill: steps and output format |
+| [checklist.md](checklist.md) | Field-by-field checklist used by the skill |
 | [test-log.txt](test-log.txt) | Source of facts: a fictional autotest log |
 | [draft-bug-report.md](draft-bug-report.md) | Input draft with 5 planted errors |
 | [launch-prompt.md](launch-prompt.md) | The request given to the agent |
-| [drafts/bug-report-review.md](drafts/bug-report-review.md) | Agent output: findings, corrected bug report, open questions |
+| [bug-report-review.md](bug-report-review.md) | Agent output: findings, corrected bug report, open questions |
 
-Skills only work from `.claude/skills/<name>/SKILL.md`, so this lesson keeps that folder structure.
+When the agent ran, `SKILL.md` and `checklist.md` were in `.claude/skills/review-bug-report/` (Claude Code finds skills only there), and the agent saved its result to `drafts/bug-report-review.md`. In this repo all files are flat.
 
 ## Request
 
