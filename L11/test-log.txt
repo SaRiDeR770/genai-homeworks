@@ -1,0 +1,12 @@
+Run: nightly regression, run ID R-1217
+Date: 17 December 2026, 02:00 (Asia/Tashkent)
+Environment: stage
+Build: shop-web 4.8.1
+Browser: Chromium (headless)
+FAILED tests/test_checkout.py::test_checkout_with_promo_code
+Step 1: POST /api/v1/cart/items {"sku": "SKU-1001", "qty": 2} -> 200 OK
+Step 2: POST /api/v1/cart/promo {"code": "WINTER10"} -> 200 OK, discount 10%
+Step 3: POST /api/v1/orders {"payment": "card"} -> 500 Internal Server Error
+AssertionError: expected status 201, got 500
+Retry 1: same result (500 Internal Server Error)
+Same run, PASSED: tests/test_checkout.py::test_checkout_without_promo_code (Step 3 -> 201 Created)
