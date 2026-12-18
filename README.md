@@ -14,3 +14,4 @@ Course: GenAI Basics
 | L08 | [AI for Data Analysis: Answer to Anna](L08/README.md) |
 | L09 | [Claude Ecosystem and Artifacts: Slides and a Diagram](L09/README.md) |
 | L10 | [Open Models: Granite 8B on a Mac vs ChatGPT](L10/README.md) |
+| L11 | [Agent Skill: Reviewing a Bug Report Against a Test Log](L11/README.md) |
