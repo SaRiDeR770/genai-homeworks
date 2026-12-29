@@ -100,3 +100,4 @@ Both checks passed: 7 results for 7 cases, 2 flagged, 2 reviewed. No bug was fil
 - One instruction can run a whole team when each role has one job, its own tools and a clear output file.
 - Exact work belongs to code: the agents decide what they see, and Python checks that nothing was lost and the format is right.
 - A good agent keeps uncertainty visible. The unclear case went to a human, and the injected instruction on the page was logged, not followed.
+
