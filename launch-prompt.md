@@ -1,0 +1,1 @@
+Use the qa-coordinator subagent to run the QA phase of this project: collect the test cases, execute every case in the local Demo Shop, review only the flagged cases and build the HTML report. Then summarize the results, who acts next for each failed or unclear case, and where to open the report. Do not file bugs or contact anyone. Stop after the report.

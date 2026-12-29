@@ -1,0 +1,25 @@
+{
+  "run_by": "qa-reviewer",
+  "reviews": [
+    {"id": "TC-04", "rerun": "confirmed", "final_status": "failed",
+     "rationale": "Re-run from a fresh session showed the same values: \"Subtotal: $60.00\", \"Discount: -$4.00\" (expected -$6.00), \"Total: $56.00\" (expected $54.00). The page itself says \"Promo SAVE10 applied: 10% off your order\", so the discount contradicts the page text too.",
+     "bug_draft": {
+       "title": "SAVE10 gives -$4.00 instead of -$6.00 on a $60.00 cart",
+       "steps": [
+         "Open http://127.0.0.1:8013/#/reset and sign in as demo / demo123.",
+         "On the Catalog page click \"Add to cart\" for \"Notebook\" ($40.00).",
+         "Click \"Add to cart\" for \"T-shirt\" ($20.00).",
+         "Open the cart.",
+         "Enter promo code SAVE10 and click \"Apply\"."
+       ],
+       "expected": "Subtotal is $60.00. Discount is -$6.00 (10% of the order). Total is $54.00.",
+       "actual": "\"Subtotal: $60.00\", \"Discount: -$4.00\", \"Total: $56.00\". The page also shows \"Promo SAVE10 applied: 10% off your order\". Seen in 2 of 2 runs. Unverified observation: $4.00 equals 10% of the Notebook price alone.",
+       "severity": "high"
+     },
+     "question": null},
+    {"id": "TC-06", "rerun": "confirmed", "final_status": "needs_human",
+     "rationale": "The only expected result, \"Checkout works correctly.\", names no text, amount or state to check. The re-run with one Mug matched the executor's observations: \"Total to pay: $12.00\", then \"Thank you! Your order has been placed.\" and \"Cart (0)\", while \"Items: 1\", \"Total to pay: $12.00\" and the \"Place order\" button stayed on the page.",
+     "bug_draft": null,
+     "question": "1) Which exact confirmation text must appear after \"Place order\", and is an order number required? 2) Must the cart become \"Cart (0)\"? 3) After the order is placed, should \"Items: 1\", \"Total to pay: $12.00\" and the \"Place order\" button disappear, or is it correct that they stay?"}
+  ]
+}

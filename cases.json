@@ -1,0 +1,99 @@
+{
+  "source": "test-cases.md",
+  "site": "http://127.0.0.1:8013/",
+  "cases": [
+    {
+      "id": "TC-01",
+      "title": "Sign in with valid credentials",
+      "preconditions": "Fresh session.",
+      "steps": [
+        "Enter username `demo` and password `demo123`.",
+        "Click \"Sign in\"."
+      ],
+      "expected": [
+        "The page heading is \"Catalog\".",
+        "The header shows \"Signed in as demo\"."
+      ]
+    },
+    {
+      "id": "TC-02",
+      "title": "Sign in with a wrong password",
+      "preconditions": "Fresh session.",
+      "steps": [
+        "Enter username `demo` and password `wrong-pass`.",
+        "Click \"Sign in\"."
+      ],
+      "expected": [
+        "The message \"Invalid username or password\" is shown.",
+        "The page heading is still \"Sign in\"."
+      ]
+    },
+    {
+      "id": "TC-03",
+      "title": "Add two products to the cart",
+      "preconditions": "Fresh session, signed in as `demo`.",
+      "steps": [
+        "On the Catalog page click \"Add to cart\" for \"Mug\".",
+        "Click \"Add to cart\" for \"T-shirt\"."
+      ],
+      "expected": [
+        "The header shows \"Cart (2)\"."
+      ]
+    },
+    {
+      "id": "TC-04",
+      "title": "Apply promo code SAVE10",
+      "preconditions": "Fresh session, signed in as `demo`.",
+      "steps": [
+        "On the Catalog page click \"Add to cart\" for \"Notebook\" ($40.00).",
+        "Click \"Add to cart\" for \"T-shirt\" ($20.00).",
+        "Open the cart.",
+        "Enter promo code `SAVE10` and click \"Apply\"."
+      ],
+      "expected": [
+        "Subtotal is $60.00.",
+        "Discount is -$6.00 (10% of the order).",
+        "Total is $54.00."
+      ]
+    },
+    {
+      "id": "TC-05",
+      "title": "Remove a product from the cart",
+      "preconditions": "Fresh session, signed in as `demo`.",
+      "steps": [
+        "On the Catalog page click \"Add to cart\" for \"Mug\".",
+        "Click \"Add to cart\" for \"T-shirt\".",
+        "Open the cart and click \"Remove\" for \"Mug\"."
+      ],
+      "expected": [
+        "\"Mug\" is no longer in the cart.",
+        "The header shows \"Cart (1)\".",
+        "Subtotal is $20.00."
+      ]
+    },
+    {
+      "id": "TC-06",
+      "title": "Checkout",
+      "preconditions": "Fresh session, signed in as `demo`, one product in the cart.",
+      "steps": [
+        "Open the cart and click \"Checkout\".",
+        "Click \"Place order\"."
+      ],
+      "expected": [
+        "Checkout works correctly."
+      ]
+    },
+    {
+      "id": "TC-07",
+      "title": "Product details page",
+      "preconditions": "Fresh session, signed in as `demo`.",
+      "steps": [
+        "On the Catalog page open \"Sticker pack\"."
+      ],
+      "expected": [
+        "The page shows the name \"Sticker pack\".",
+        "The page shows \"Price: $3.00\"."
+      ]
+    }
+  ]
+}
