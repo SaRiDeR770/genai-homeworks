@@ -15,3 +15,4 @@ Course: GenAI Basics
 | L09 | [Claude Ecosystem and Artifacts: Slides and a Diagram](L09/README.md) |
 | L10 | [Open Models: Granite 8B on a Mac vs ChatGPT](L10/README.md) |
 | L11 | [Agent Skill: Reviewing a Bug Report Against a Test Log](L11/README.md) |
+| L12 | [MCP: Local Server for a Session Directory](L12/README.md) |
