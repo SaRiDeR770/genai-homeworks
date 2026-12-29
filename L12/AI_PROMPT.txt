@@ -1,0 +1,13 @@
+Create server.py in this folder: a local MCP server in Python for sessions.json.
+
+Requirements:
+1. Use the official MCP Python SDK, version 1.x (pinned in requirements.txt): from mcp.server.fastmcp import FastMCP. Transport: stdio.
+2. Expose exactly one tool: get_session(session_id: str). No other tools. The server only reads data.
+3. On every call, read sessions.json from the folder where server.py is located (use the path of server.py, not the current working directory), so that an edit to the file shows up in the next response.
+4. If the record exists, return a dict with: found = true, session_id, title, date, start, duration_minutes, registration_required. All values exactly as in the file.
+5. If there is no such record, return: found = false, session_id = the requested ID, message = "No session with this ID in sessions.json". Never invent values.
+6. Do not print anything to stdout: stdout is the MCP channel. If you need logs, write them to stderr.
+7. Do not change sessions.json, check.py or any other file. No network calls.
+8. Keep the code short and readable. Give the tool a clear docstring, because the model sees it as the tool description.
+
+When you are done, show me the code of server.py. Do not run check.py.

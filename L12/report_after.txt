@@ -1,0 +1,11 @@
+L12 MCP check · after · 2026-12-29 09:03:58
+Python 3.14.4 · mcp 1.30.0
+Client: check.py · Server: server.py (stdio) · Source: sessions.json
+
+[OK] tools/list: get_session
+       MCP reply W101: {"found": true, "session_id": "W101", "title": "How an AI agent works", "date": "2026-11-04", "start": "20:00", "duration_minutes": 90, "registration_required": true}
+[OK] W101: found=true, start=20:00 (sessions.json: 20:00)
+       MCP reply W999: {"found": false, "session_id": "W999", "message": "No session with this ID in sessions.json"}
+[OK] W999: found=false
+
+RESULT: all checks passed
